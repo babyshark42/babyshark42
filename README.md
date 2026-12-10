@@ -16,10 +16,10 @@
 
 ## 🤖 About me
 
-- 🎓 **M.Eng. Robotics & Automation** @ KMUTT (กำลังเรียน) · B.Eng. Electrical Engineering @ Kasetsart University
-- 🏭 เคยเป็น **Maintenance Engineer** 3 ปี ดูแล PLC Mitsubishi และวงจรไฟฟ้าในโรงงาน
-- 🛰️ ตอนนี้ทำ **mobile robots**: TurtleBot3, ROS 2 Humble, Nav2, EKF, Camera + LiDAR fusion
-- ⚡ ชอบงานที่เชื่อม **ฮาร์ดแวร์กับซอฟต์แวร์** ตั้งแต่ไมโครคอนโทรลเลอร์ ไปจนถึงเว็บแอป
+- 🎓 **M.Eng. Robotics & Automation** @ KMUTT (in progress) · B.Eng. Electrical Engineering @ Kasetsart University
+- 🏭 3 years as a **Maintenance Engineer**: Mitsubishi PLC logic and factory electrical systems
+- 🛰️ Currently building **mobile robots**: TurtleBot3, ROS 2 Humble, Nav2, EKF, camera + LiDAR fusion
+- ⚡ Love work that connects **hardware and software**, from microcontrollers to web apps
 
 ## 🧰 Tech stack
 
@@ -41,14 +41,14 @@
 
 | | Project | |
 | :---: | --- | --- |
-| 🛰️ | **[Perception_Final](https://github.com/babyshark42/Perception_Final)** | Camera-LiDAR fusion navigation บน TurtleBot3 (ROS 2 + Nav2) |
-| 🎯 | **[Perception_Week10](https://github.com/babyshark42/Perception_Week10)** | รวม object detection จากกล้องกับระยะจาก LiDAR เป็นพิกัดบนแผนที่ |
-| 🧭 | **[Perception_Week9](https://github.com/babyshark42/Perception_Week9)** | EKF + PID heading control และการทดลองวิ่งตรง |
-| 🌀 | **[SolveMaze2025](https://github.com/babyshark42/SolveMaze2025)** | หุ่นแก้เขาวงกต: LiDAR, OpenCV, ArUco, MQTT |
-| ⚖️ | **[2wheelBalanced](https://github.com/babyshark42/2wheelBalanced)** | หุ่นทรงตัวสองล้อ ESP32 + PID + Kalman ปรับค่าผ่านเว็บ |
-| 🦾 | **[robotARM-ui](https://github.com/babyshark42/robotARM-ui)** · **[Robot_ArmCalculation](https://github.com/babyshark42/Robot_ArmCalculation)** | หน้าควบคุมและคำนวณแขนกล |
-| 🍥 | **[naruto-shadow-clone-jutsu](https://github.com/babyshark42/naruto-shadow-clone-jutsu)** | แยกเงาพันร่างผ่านเว็บแคม ด้วย hand tracking + โมเดลท่ามือ |
-| 🌱 | **[my-smart-farm](https://github.com/babyshark42/my-smart-farm)** | แดชบอร์ดฟาร์มอัจฉริยะ |
-| 🐱 | **[ไปไหนดี](https://pai-nai-dee-beryl.vercel.app)** | เว็บนัดวันว่าง วางแพลนเที่ยว หารบิลกับเพื่อน (Next.js + Supabase) |
+| 🛰️ | **[Perception_Final](https://github.com/babyshark42/Perception_Final)** | Camera-LiDAR fusion navigation on TurtleBot3 (ROS 2 + Nav2) |
+| 🎯 | **[Perception_Week10](https://github.com/babyshark42/Perception_Week10)** | Fuses camera object detection with LiDAR range into positions on the map |
+| 🧭 | **[Perception_Week9](https://github.com/babyshark42/Perception_Week9)** | EKF + PID heading control and straight-line driving experiments |
+| 🌀 | **[SolveMaze2025](https://github.com/babyshark42/SolveMaze2025)** | Maze-solving robot: LiDAR, OpenCV, ArUco, MQTT |
+| ⚖️ | **[2wheelBalanced](https://github.com/babyshark42/2wheelBalanced)** | Two-wheel self-balancing robot: ESP32, PID + Kalman, tuned live from a web page |
+| 🦾 | **[robotARM-ui](https://github.com/babyshark42/robotARM-ui)** · **[Robot_ArmCalculation](https://github.com/babyshark42/Robot_ArmCalculation)** | Robot arm control UI and kinematics |
+| 🍥 | **[naruto-shadow-clone-jutsu](https://github.com/babyshark42/naruto-shadow-clone-jutsu)** | Shadow clone effect from your webcam with hand tracking + a custom gesture model |
+| 🌱 | **[my-smart-farm](https://github.com/babyshark42/my-smart-farm)** | Smart farm dashboard |
+| 🐱 | **[Pai Nai Dee](https://pai-nai-dee-beryl.vercel.app)** | Trip planner for friends: find free days, plan routes, split bills (Next.js + Supabase) |
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:bc13fe,50:00f3ff,100:050510" />
